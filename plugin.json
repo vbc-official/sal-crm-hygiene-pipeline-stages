@@ -1,0 +1,17 @@
+{
+  "name": "sal-crm-hygiene-pipeline-stages",
+  "displayName": "Enforcing Verifiable Buyer-Exit Criteria in CRM Pipeline Stages (Áp dụng tiêu chí đầu ra của người mua để chuẩn hóa các giai đoạn CRM)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-crm-hygiene-pipeline-stages",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Enforcing Verifiable Buyer-Exit Criteria in CRM Pipeline Stages | Áp dụng tiêu chí đầu ra của người mua để chuẩn hóa các giai đoạn CRM - Thiết kế các giai đoạn pipeline CRM dựa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-crm-hygiene-pipeline-stages (Áp dụng tiêu chí đầu ra của người mua để chuẩn hóa các giai đoạn CRM) to my current task",
+    "Validate inputs and checklist for sal-crm-hygiene-pipeline-stages"
+  ]
+}
